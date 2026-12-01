@@ -8,7 +8,7 @@ export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Untitled Dice Game",
-  description: "A Unity and C# project combining dice rerolls, card loadouts, and turn-based combat.",
+  description: "A turn-based Unity game with dice rerolls, card loadouts, and upgrades.",
 };
 
 export default async function UntitledDiceGamePage() {

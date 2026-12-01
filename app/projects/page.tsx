@@ -14,13 +14,13 @@ export default function ProjectsPage() {
       <header className="page-heading">
         <p className="eyebrow">Selected work</p>
         <h1>
-          Projects with
+          My projects.
           <br />
-          <span>something to explore.</span>
+          <span>Games, tools, and APIs.</span>
         </h1>
         <p className="lead">
-          Games, backend systems, and interactive tools. Each case study walks
-          through the problem, the implementation, and the code behind it.
+          These are a few of the projects I’ve worked on. Each page has a short
+          explanation, screenshots or a demo, and a link to the code.
         </p>
       </header>
 
@@ -31,7 +31,7 @@ export default function ProjectsPage() {
       </div>
 
       <section className="archive-section">
-        <p className="eyebrow">More to explore</p>
+        <p className="eyebrow">Other projects</p>
         <h2>Smaller projects & experiments</h2>
         <div className="archive-links">
           <Link href="/projects/capstone">Capstone project files</Link>

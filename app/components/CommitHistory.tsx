@@ -13,12 +13,12 @@ export default function CommitHistory({ history }: { history: CommitHistoryResul
         <div>
           <p className="eyebrow">Development history</p>
           <h2 id="commit-history-title">Recent GitHub commits</h2>
-          <p className="commit-intro">Follow the project through changes recorded in the repository.</p>
+          <p className="commit-intro">Here’s what I’ve been changing in the project.</p>
         </div>
         <a className="text-action" href={diceHistoryUrl}>View full commit history</a>
       </div>
       {history.source === "snapshot" && history.verifiedOn && (
-        <p className="commit-snapshot">Saved history from {formatDate(history.verifiedOn)}. Visit GitHub for the latest changes.</p>
+        <p className="commit-snapshot">Saved history from {formatDate(history.verifiedOn)}. You can find newer changes on GitHub.</p>
       )}
       <ol className="commit-list">
         {history.commits.map(commit => (

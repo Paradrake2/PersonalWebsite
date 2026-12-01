@@ -4,7 +4,7 @@ import type { ProjectScreenshot } from "../lib/projects";
 export default function ProjectGallery({ screenshots }: { screenshots: ProjectScreenshot[] }) {
   return (
     <section className="project-gallery" aria-label="Project screenshots">
-      <p className="eyebrow">Development screenshots</p>
+      <p className="eyebrow">Screenshots</p>
       <div className="gallery-grid">
         {screenshots.map((screenshot, index) => (
           <figure key={screenshot.src} className={index === 0 ? "gallery-featured" : undefined}>

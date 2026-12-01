@@ -12,11 +12,11 @@ export default function CaseStudy({ project, children, media }: { project: Proje
         <div className="actions">{project.demo && <Link className="button button-primary" href={project.demo}>{project.demoLabel}</Link>}<a className="button button-secondary" href={project.source}>View source code</a></div>
       </header>
       <dl className="project-facts"><div><dt>My role</dt><dd>{project.role}</dd></div><div><dt>Built with</dt><dd>{project.technologies.join(" · ")}</dd></div></dl>
-      {media ?? (project.screenshots?.length ? <ProjectGallery screenshots={project.screenshots} /> : <figure><ProjectVisual project={project} /><figcaption>{project.image ? `${project.title} preview.` : "Concept illustration of the project."} {project.demo ? "Open the demo to see it in action." : "Explore the implementation in the source code."}</figcaption></figure>)}
-      <div className="case-columns"><section><p className="eyebrow">The problem</p><h2>What I set out to build</h2><p>{project.problem}</p><h3>Core features</h3><ul className="feature-list">{project.features.map(feature => <li key={feature}>{feature}</li>)}</ul></section><section><p className="eyebrow">The approach</p><h2>Technical decisions</h2><ul className="decision-list">{project.decisions.map(decision => <li key={decision}>{decision}</li>)}</ul></section></div>
+      {media ?? (project.screenshots?.length ? <ProjectGallery screenshots={project.screenshots} /> : <figure><ProjectVisual project={project} /><figcaption>{project.image ? `Screenshot of ${project.title}.` : "Project illustration."} {project.demo ? "You can try it using the demo link above." : "See the repository for the code."}</figcaption></figure>)}
+      <div className="case-columns"><section><p className="eyebrow">Overview</p><h2>What it does</h2><p>{project.problem}</p><h3>Features</h3><ul className="feature-list">{project.features.map(feature => <li key={feature}>{feature}</li>)}</ul></section><section><p className="eyebrow">Code</p><h2>How it works</h2><ul className="decision-list">{project.decisions.map(decision => <li key={decision}>{decision}</li>)}</ul></section></div>
       {project.note && <p className="notice">{project.note}</p>}
       {children}
-      <section className="contact-strip"><div><p className="eyebrow">See the implementation</p><h2>Explore the code behind the project.</h2></div><a className="button button-secondary" href={project.source}>Open GitHub repository</a></section>
+      <section className="contact-strip"><div><p className="eyebrow">Source code</p><h2>The code is on GitHub.</h2></div><a className="button button-secondary" href={project.source}>View repository</a></section>
     </main>
   );
 }

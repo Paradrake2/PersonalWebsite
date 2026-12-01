@@ -7,9 +7,9 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://personal-website-six-pink-95.vercel.app"),
   title: { default: "Leo Goldstein | Software Developer", template: "%s | Leo Goldstein" },
-  description: "Computer Science student at Purdue Indianapolis building games, interactive web applications, and backend APIs. Explore Leo Goldstein’s projects and code.",
-  openGraph: { type: "website", locale: "en_US", siteName: "Leo Goldstein", title: "Leo Goldstein | Software Developer", description: "Games, web applications, and backend APIs. Selected work by a Computer Science student at Purdue Indianapolis.", images: [{ url: "/social-preview.png", width: 1200, height: 630, alt: "Leo Goldstein, software developer and Computer Science student at Purdue Indianapolis" }] },
-  twitter: { card: "summary_large_image", title: "Leo Goldstein | Software Developer", description: "Games, web applications, and backend APIs.", images: ["/social-preview.png"] },
+  description: "Leo Goldstein’s projects in game development, web apps, and backend APIs. Computer Science student at Purdue Indianapolis.",
+  openGraph: { type: "website", locale: "en_US", siteName: "Leo Goldstein", title: "Leo Goldstein | Software Developer", description: "Projects by Leo Goldstein, a Computer Science student at Purdue Indianapolis.", images: [{ url: "/social-preview.png", width: 1200, height: 630, alt: "Leo Goldstein, software developer and Computer Science student at Purdue Indianapolis" }] },
+  twitter: { card: "summary_large_image", title: "Leo Goldstein | Software Developer", description: "Games, web apps, and APIs by Leo Goldstein.", images: ["/social-preview.png"] },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
